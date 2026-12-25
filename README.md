@@ -13,7 +13,7 @@ A 4-layer, automotive-grade **dual independent synchronous buck converter** desi
 | Output voltage range | **1 V – 20 V** per channel, set with an onboard trim pot (RV1 / RV2). Output must be below input |
 | Output current | **15 A** per channel |
 | Output power | **250 W per channel**, 500 W combined |
-| Switching frequency | 440 kHz |
+| Switching frequency | 440 kHz as built (set by R16 on the RT pin); can be raised **up to 2 MHz** by changing R16, since the LM5143-Q1 supports switching frequencies up to 2.2 MHz |
 | Controller | TI LM5143-Q1 (AEC-Q100), independent dual mode (MODE = GND) |
 | Power stage | 4 × Infineon IPC50N04S5L-5R5 40 V N-MOSFETs (synchronous high and low side per channel) |
 | Inductors | 2.3 µH per channel |
@@ -27,6 +27,8 @@ A 4-layer, automotive-grade **dual independent synchronous buck converter** desi
 ![Main schematic](images/schematic_main.png)
 
 ![Input/output capacitors, connectors and indicators](images/schematic_caps_connectors.png)
+
+Running at a higher switching frequency (up to 2 MHz) lets you use a smaller inductor and fewer output capacitors, but switching losses rise. Re-check the inductor value, current-sense settings and loop compensation (COMP network) whenever you change R16.
 
 Each channel has its own input bank (3 × 10 µF + 4 × 10 nF) and output bank (5 × 47 µF + 0.1 µF). The output voltage is set by a feedback divider with a trim pot (100 kΩ top resistor, trim pot plus 2.2 kΩ bottom resistor), so each rail can be adjusted on the bench without swapping parts.
 
