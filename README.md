@@ -93,44 +93,11 @@ flowchart LR
 
 ## Design calculations
 
-<details open>
-<summary><b>Output voltage</b></summary>
+All power-stage, current-sense and compensation values for this controller can be calculated with TI's official Excel calculator:
 
-The LM5143-Q1 regulates FB to a 0.6 V reference:
+**[LM5143DESIGN-CALC: LM5143-Q1 Controller Quickstart Design Tool](https://www.ti.com/tool/LM5143DESIGN-CALC)**
 
-$$V_{OUT} = 0.6\,\text{V}\left(1 + \frac{R_{top}}{R_{bottom}}\right)$$
-
-- R_top = 100 kΩ (R19 for VOUT1, R23 for VOUT2)
-- R_bottom = 2.2 kΩ (R20 / R21) in series with the trim pot (RV2 / RV1)
-
-Setting 20 V needs R_bottom ≈ 3.1 kΩ, and setting 1 V needs R_bottom ≈ 150 kΩ.
-</details>
-
-<details open>
-<summary><b>Switching frequency</b></summary>
-
-The oscillator is set by the resistor from RT to AGND (R16). The datasheet's two points (10 kΩ → 2.2 MHz, and 49.9 kΩ → 440 kHz on this board) follow roughly:
-
-$$R_{RT}\,[\text{k}\Omega] \approx \frac{22\,000}{f_{SW}\,[\text{kHz}]}$$
-
-So about **11 kΩ gives 2 MHz**. Use Equation 1 in the LM5143-Q1 datasheet for the exact value. At higher frequency you can use a smaller inductor and fewer output capacitors, but switching losses rise. Re-check the inductor, current-sense settings and COMP network whenever you change R16.
-</details>
-
-<details open>
-<summary><b>Inductor ripple</b></summary>
-
-$$\Delta I_L = \frac{V_{OUT}\left(1 - \frac{V_{OUT}}{V_{IN}}\right)}{L \cdot f_{SW}}$$
-
-Example, 24 V → 12 V with L = 2.3 µH at 440 kHz: **ΔI_L ≈ 5.9 A peak-to-peak**, about 40 % of the 15 A rated current.
-</details>
-
-<details open>
-<summary><b>Current limit</b></summary>
-
-$$I_{peak} = \frac{V_{CS(th)}}{R_S} = \frac{73\,\text{mV}}{4\,\text{m}\Omega} \approx 18.3\,\text{A}$$
-
-Subtracting half the ripple (≈ 3 A) puts the overcurrent trip at about **15 A DC output current** per channel.
-</details>
+Enter the input range, output voltage, output current and switching frequency. The tool then works out the inductor, output and input capacitance, current-sense resistor, RT (switching frequency) and loop-compensation values. Use it to re-run the design for a different output voltage or a higher switching frequency (up to 2 MHz).
 
 ## Schematic
 
