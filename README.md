@@ -188,8 +188,6 @@ The EN and PG lines have 100 kΩ pull-ups on the board.
 
 All custom symbols, footprints and 3D models load from the repo through `${KIPRJMOD}`, so no library setup is needed. Standard passives, diodes, LEDs, trim pots and the pin header use the stock KiCad libraries.
 
-**To order boards,** upload `fabrication/BuckConverter-gerbers.zip` to any PCB fab as a 4-layer board.
-
 ## Build and test results
 
 Coming soon: photos of the assembled board, efficiency curves, and oscilloscope captures of the switch node, output ripple and load-step response.
@@ -221,7 +219,7 @@ Coming soon: photos of the assembled board, efficiency curves, and oscilloscope 
 │       └── Inductor.stp
 ├── fabrication/
 │   ├── gerbers/                    Gerbers, drill files, job file
-│   └── BuckConverter-gerbers.zip   Same, zipped for upload to a fab
+│   └── BuckConverter-gerbers.zip   Same files, zipped
 ├── docs/
 │   └── images/                     Renders, schematics, layout
 ├── LICENSE
