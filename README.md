@@ -107,8 +107,19 @@ Enter the input range, output voltage, output current and switching frequency. T
 ## PCB layout
 
 <p align="center">
-  <img src="docs/images/pcb_layout.png" width="600" alt="PCB layout">
+  <img src="docs/images/pcb_layout.png" width="600" alt="PCB layout, all copper layers">
 </p>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/layer_f_cu.png" width="380" alt="F.Cu"><br><sub>F.Cu (top)</sub></td>
+    <td align="center"><img src="docs/images/layer_in1_cu.png" width="380" alt="In1.Cu"><br><sub>In1.Cu (inner 1)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/layer_in2_cu.png" width="380" alt="In2.Cu"><br><sub>In2.Cu (inner 2)</sub></td>
+    <td align="center"><img src="docs/images/layer_b_cu.png" width="380" alt="B.Cu"><br><sub>B.Cu (bottom)</sub></td>
+  </tr>
+</table>
 
 - Wide copper pours for VBUS, SW1/SW2, VOUT1/VOUT2 and PGND are sized for 15 A per channel and 30 A at the input.
 - The input enters at the bottom edge (VBUS + GND), and each output exits on its own side (VOUTx + GND).
