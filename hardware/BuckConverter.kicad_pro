@@ -562,7 +562,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "Gerber files/",
+      "plot": "../fabrication/gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

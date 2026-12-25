@@ -101,7 +101,7 @@
 		(uuid "8a8baeac-897c-41af-a44a-5ddcf0e146af")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/IPC50N04S5L5R5ATMA1.stp"
+	(model "${KIPRJMOD}/3d-models/IPC50N04S5L5R5ATMA1.stp"
 		(offset
 			(xyz 0 -1 0)
 		)

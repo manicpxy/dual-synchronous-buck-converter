@@ -149,7 +149,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "Gerber files/")
+			(outputdirectory "../fabrication/gerbers/")
 		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
@@ -737,7 +737,7 @@
 			(uuid "a82c6858-e6ca-4b88-b09a-1a1caf350df8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Inductor.stp"
+		(model "${KIPRJMOD}/3d-models/Inductor.stp"
 			(offset
 				(xyz 6.5 2.75 0)
 			)
@@ -1176,7 +1176,7 @@
 			(uuid "51a6ce1f-3e37-4bf3-bfaf-0771ceb3ed2d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Inductor.stp"
+		(model "${KIPRJMOD}/3d-models/Inductor.stp"
 			(offset
 				(xyz 6.5 2.75 0)
 			)
@@ -5191,7 +5191,7 @@
 			(uuid "6fa79075-7cfe-484d-b6a7-8eefc18940c5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/IPC50N04S5L5R5ATMA1.stp"
+		(model "${KIPRJMOD}/3d-models/IPC50N04S5L5R5ATMA1.stp"
 			(offset
 				(xyz 0 -1 0)
 			)
@@ -5370,7 +5370,7 @@
 			(uuid "9198cf59-de43-4fd4-bc65-77dbc151e653")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/IPC50N04S5L5R5ATMA1.stp"
+		(model "${KIPRJMOD}/3d-models/IPC50N04S5L5R5ATMA1.stp"
 			(offset
 				(xyz 0 -1 0)
 			)
@@ -7514,7 +7514,7 @@
 			(uuid "7a8b0d96-fc10-4813-8df6-aed28827e4cf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/IPC50N04S5L5R5ATMA1.stp"
+		(model "${KIPRJMOD}/3d-models/IPC50N04S5L5R5ATMA1.stp"
 			(offset
 				(xyz 0 -1 0)
 			)
@@ -10643,7 +10643,7 @@
 			(uuid "e1c018ea-83ba-40c1-8ac7-102b05e89d65")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/LM5143QRWGRQ1.stp"
+		(model "${KIPRJMOD}/3d-models/LM5143QRWGRQ1.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13120,7 +13120,7 @@
 			(uuid "6133c5ff-f1e5-4127-bb8a-8a5ea85169b3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/IPC50N04S5L5R5ATMA1.stp"
+		(model "${KIPRJMOD}/3d-models/IPC50N04S5L5R5ATMA1.stp"
 			(offset
 				(xyz 0 -1 0)
 			)

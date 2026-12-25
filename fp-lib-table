@@ -1,7 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "inductor_2.3uH") (type "KiCad") (uri "${KIPRJMOD}/inductor_2.3uH.pretty") (options "") (descr "2.3uH power inductor"))
-	(lib (name "Mosfet-buck") (type "KiCad") (uri "${KIPRJMOD}/Mosfet-buck.pretty") (options "") (descr "IPC50N04S5L-5R5 MOSFET"))
-	(lib (name "Buck_Converter_IC") (type "KiCad") (uri "${KIPRJMOD}/Buck_Converter_IC.pretty") (options "") (descr "LM5143-Q1 VQFN-40"))
-	(lib (name "Connector") (type "KiCad") (uri "${KIPRJMOD}/Connector.pretty") (options "") (descr "Power connector pads"))
-)

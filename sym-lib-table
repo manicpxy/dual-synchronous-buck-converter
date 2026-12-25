@@ -1,5 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "BuckController") (type "KiCad") (uri "${KIPRJMOD}/BuckController.kicad_sym") (options "") (descr "LM5143-Q1 symbol"))
-	(lib (name "sans") (type "KiCad") (uri "${KIPRJMOD}/sans.kicad_sym") (options "") (descr ""))
-)

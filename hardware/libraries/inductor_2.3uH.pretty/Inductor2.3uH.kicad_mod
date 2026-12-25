@@ -93,7 +93,7 @@
 		(uuid "927da65d-d857-4c09-a8e4-a345a3718a45")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Inductor.stp"
+	(model "${KIPRJMOD}/3d-models/Inductor.stp"
 		(offset
 			(xyz 6.5 2.75 0)
 		)
