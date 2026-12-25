@@ -31,7 +31,6 @@ Two fully independent synchronous buck regulators on one 101 × 89 mm board. An 
 - [PCB layout](#pcb-layout)
 - [Connectors and pinout](#connectors-and-pinout)
 - [Getting started](#getting-started)
-- [Build and test results](#build-and-test-results)
 - [Repository structure](#repository-structure)
 - [License](#license)
 
@@ -49,7 +48,7 @@ Two fully independent synchronous buck regulators on one 101 × 89 mm board. An 
 
 | Parameter | Value |
 |---|---|
-| Input voltage (VBUS) | Up to **25 V**, 30 A input path (the LM5143-Q1 needs at least 3.5 V to start) |
+| Input voltage (VBUS) | Up to **25 V**, 30 A input path |
 | Outputs | 2 independent channels (VOUT1, VOUT2) |
 | Output voltage | **1 V – 20 V** per channel, set by trim pot (RV2 → VOUT1, RV1 → VOUT2); output must be below input |
 | Output current | **15 A** per channel |
@@ -111,7 +110,7 @@ Enter the input range, output voltage, output current and switching frequency. T
   <img src="docs/images/pcb_layout.png" width="600" alt="PCB layout">
 </p>
 
-- Wide copper pours for VBUS, SW1/SW2, VOUT1/VOUT2 and PGND carry 15 A per channel and 30 A at the input.
+- Wide copper pours for VBUS, SW1/SW2, VOUT1/VOUT2 and PGND are sized for 15 A per channel and 30 A at the input.
 - The input enters at the bottom edge (VBUS + GND), and each output exits on its own side (VOUTx + GND).
 - A 4-layer stack-up (F.Cu, In1.Cu, In2.Cu, B.Cu) adds copper area for the high-current paths.
 - The 13-pin header along the top edge brings out control and monitoring signals.
@@ -154,10 +153,6 @@ The EN and PG lines have 100 kΩ pull-ups on the board.
 3. Open `hardware/BuckConverter.kicad_pro`.
 
 All custom symbols, footprints and 3D models load from the repo through `${KIPRJMOD}`, so no library setup is needed. Standard passives, diodes, LEDs, trim pots and the pin header use the stock KiCad libraries.
-
-## Build and test results
-
-Coming soon: photos of the assembled board, efficiency curves, and oscilloscope captures of the switch node, output ripple and load-step response.
 
 ## Repository structure
 
