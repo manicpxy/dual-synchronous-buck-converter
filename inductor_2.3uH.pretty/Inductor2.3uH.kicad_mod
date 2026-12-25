@@ -1,0 +1,107 @@
+(footprint "Inductor2.3uH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "L**"
+		(at 0 -19.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "383b2901-83e6-4726-9fa6-0f51e3291424")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "2.3uH"
+		(at 0 -18 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0fe0c3a5-eaee-42c8-91ce-1c3901109c8d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8745ff6b-27c4-4850-8f15-18fb6d4ccd73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f70eb4de-db2d-48e0-a6bb-5a2a7f5043a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 0.29 -8.7)
+		(end 12.54 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a7b3e5b0-0dcb-41f2-9e19-cad16e555396")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -16.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "975dec78-67f2-494d-bf49-7342f3023f63")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 11.35 -2.54)
+		(size 2.9 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.02326951591)
+		(uuid "c87d8145-dfef-4b12-ba73-1e6b0e5c8d9b")
+	)
+	(pad "2" smd roundrect
+		(at 1.45 -2.7)
+		(size 2.9 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.02326951591)
+		(uuid "927da65d-d857-4c09-a8e4-a345a3718a45")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Inductor.stp"
+		(offset
+			(xyz 6.5 2.75 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
