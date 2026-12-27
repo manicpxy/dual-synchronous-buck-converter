@@ -19,7 +19,7 @@
 
 </div>
 
-Two fully independent synchronous buck regulators on one 101 × 89 mm board. An input of up to **25 V** is converted into two outputs, each adjustable from **1 V to 20 V** and rated for **15 A / 250 W**.
+Two fully independent synchronous buck regulators on one 101 × 89 mm board. An input of up to **65 V** is converted into two outputs, each adjustable from **1 V to 20 V** and rated for **15 A / 250 W**.
 
 ## Contents
 
